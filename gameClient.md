@@ -1,8 +1,10 @@
 # gameClient
-
+![](https://github.com/spyroy/mtg3/blob/master/Ex3/data/5669e2ca-a310-453f-8610-4caf3a91fe51.jpg)
 ### this packege represents the game itself including the gui and the algorithms of the game it has the folowing classes:
 * 1. Fruit/FruitInterface - represents the fruit on the map, it is posibble to eat the fruit only on the right direction, for banana from high id to low (type -1), and for apple from low id to high (type 1). every fruit has a diffrent value and sits on specifiv uniqu edge.
-* 2. Robot/RobotInterface - represents the robots on the map, in manual mode you will have to move the robots to the fruits and gain score, in automatic mode you will just need to watch the robots eat the fruits by the algorithm givven to them. each robot has value (the score he gained so far) and speed, which is incresing if the robot ate enough fruits.
+* 2. Robot/RobotInterface - represents the robots on the map, in manual mode you will have to move the robots to the fruits and gain score, in automatic mode you will just need to watch the robots eat the fruits by the algorithm givven to them. each robot has value (the score he gained so far) and speed, which is incresing if the robot ate enough fruits. robots can only move to nighbors node.
 * 3. FruitComperator - tells which fruit has more value.
 * 4. MyGameGui - the first window that apears on start up, it has the options to show instructions but the mods, and information about each level. the mods buttons are in the middle of the window and clicking on them will open a new window with the wanted mode.
-* 5. MyGame
+* 5. MyGame - represents the manual mode, to move the robots just click on the screen with the mouse, a messege will apear and you will have to choose the node id you want the robot to move, according to the id chosen the robot that can reach this node will go there. for example if there is a robot on node - 0, and robot on node 5, and you entered - 1, the robot on node -0 will move because - 1 is its neighbor.
+* 6. MyGameAuto - represents the automatic mode, just watch and learn.
+* 7. KML_Logger - this class is responsible to save every game to kml file which can be opened on google earth, in the file there are all steeps that happened in the game.
